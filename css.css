@@ -1,0 +1,50 @@
+h2{
+background-color: cadetblue;
+border-radius: 10px;
+border: solid red 3px;
+text-align: center;
+
+}
+.red{
+    color: red;
+}
+h3{
+    color: green;
+}
+.pr{
+    background-color: yellow;
+    color: darkolivegreen;
+    text-align: center;
+}
+p{
+    color: cornflowerblue;
+    background-color: yellow;
+}
+input{
+
+font-size: 100px;
+}
+button{
+color: white;
+    background-color: aquamarine;
+    font-size: 30px;
+}
+.green{
+color: white;
+background-color: green;
+}
+.red{
+color: white;
+background-color: red;
+}
+.black{
+color: white;
+background-color: black;
+}
+.blue{
+color:white ;
+background-color: blue;
+} 
+table{
+    font-size: 30px;
+}
